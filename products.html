@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | AgriHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Hind Siliguri', sans-serif; }
+        .page-header { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center; color: white; padding: 80px 0;
+        }
+        .navbar-brand { font-weight: bold; color: #28a745 !important; }
+        .section-padding { padding: 60px 0; }
+        
+        /* Gallery Hover Effect */
+        .gallery-item { position: relative; overflow: hidden; border-radius: 10px; cursor: pointer; }
+        .gallery-item img { transition: transform 0.5s ease; width: 100%; height: 250px; object-fit: cover; }
+        .gallery-overlay {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(40, 167, 69, 0.8); color: white;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            opacity: 0; transition: opacity 0.4s ease;
+        }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+        
+        footer { background: #1a1a1a; color: white; padding: 40px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AgriHub</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contuct.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">ফসল ও পণ্য গ্যালারি</h1>
+            <p class="lead">আমাদের উৎপাদিত বিষমুক্ত ও সতেজ পণ্যের এক ঝলক</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item shadow">
+                        <img src="https://m.media-amazon.com/images/I/41lF-so7i1L._AC_UF350,350_QL80_.jpg" alt="Rice">
+                        <div class="gallery-overlay p-3 text-center">
+                            <h4>উন্নত জাতের ধান</h4>
+                            <p>সম্পূর্ণ জৈব পদ্ধতিতে চাষ করা সতেজ ধান।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item shadow">
+                        <img src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=500&q=80" alt="Vegetables">
+                        <div class="gallery-overlay p-3 text-center">
+                            <h4>তাজা শাক-সবজি</h4>
+                            <p>মাঠ থেকে সরাসরি সংগৃহীত টাটকা সবজি।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item shadow">
+                        <img src="https://img.freepik.com/free-photo/mixed-fruits-with-apple-banana-orange-other_74190-938.jpg?semt=ais_hybrid&w=740&q=80" alt="Fruits">
+                        <div class="gallery-overlay p-3 text-center">
+                            <h4>মৌসুমি ফল</h4>
+                            <p>মিষ্টি ও রসালো রাসায়নিক মুক্ত ফল।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item shadow">
+                        <img src="https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&w=500&q=80" alt="Seeds">
+                        <div class="gallery-overlay p-3 text-center">
+                            <h4>উন্নত বীজ</h4>
+                            <p>অধিক ফলনের নিশ্চয়তা দেয় এমন বীজ।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item shadow">
+                        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80" alt="Spices">
+                        <div class="gallery-overlay p-3 text-center">
+                            <h4>প্রাকৃতিক মশলা</h4>
+                            <p>শুদ্ধতা ও ঘ্রাণে অতুলনীয় মশলা।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="gallery-item shadow">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=500&q=80" alt="Farm">
+                        <div class="gallery-overlay p-3 text-center">
+                            <h4>আমাদের খামার</h4>
+                            <p>প্রকৃতির কোলে গড়ে তোলা আদর্শ খামার।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>AgriHub</h5>
+                    <p>কৃষকের বন্ধু, আধুনিক কৃষির পথপ্রদর্শক।</p>
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="./contuct.html" class="text-white text-decoration-none">Contact</a></li>
+                        <li><a href="./index.html" class="text-white text-decoration-none ">Home</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4 text-md-end">
+                    <h5>Follow Us</h5>
+                    <p>Facebook | Instagram | Twitter</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0 opacity-75">&copy; 2026 AgriHub | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

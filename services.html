@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | AgriHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Hind Siliguri', sans-serif; }
+        .page-header { 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+        }
+        .navbar-brand { font-weight: bold; color: #28a745 !important; }
+        .section-padding { padding: 70px 0; }
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 15px;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .cta-section {
+            background-color: #28a745;
+            color: white;
+            padding: 60px 0;
+        }
+        footer { background: #1a1a1a; color: white; padding: 40px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AgriHub</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contuct.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">আমাদের সেবাসমূহ</h1>
+            <p class="lead">কৃষকদের জন্য আধুনিক ও কার্যকরী কৃষি সমাধান</p>
+        </div>
+    </header>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&w=400&q=80" class="card-img-top rounded-top" alt="Soil Testing" style="height: 200px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold text-success">Soil Testing</h5>
+                            <p class="card-text text-muted">মাটির পুষ্টিগুণ পরীক্ষা করে সঠিক সার ব্যবহারের পরামর্শ।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=400&q=80" class="card-img-top rounded-top" alt="Irrigation" style="height: 200px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold text-success">Irrigation System</h5>
+                            <p class="card-text text-muted">স্বল্প পানিতে আধুনিক সেচ ব্যবস্থার মাধ্যমে ফলন বৃদ্ধি।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=400&q=80" class="card-img-top rounded-top" alt="Training" style="height: 200px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold text-success">Training</h5>
+                            <p class="card-text text-muted">নতুন প্রযুক্তির সঠিক ব্যবহারের ওপর বিশেষ প্রশিক্ষণ।</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 service-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&w=400&q=80" class="card-img-top rounded-top" alt="Crop Advice" style="height: 200px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold text-success">Crop Advice</h5>
+                            <p class="card-text text-muted">রোগবালাই দমন এবং ফলন বৃদ্ধিতে বিশেষজ্ঞ পরামর্শ।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-4">আমাদের কৃষক কমিউনিটিতে যোগ দিন</h2>
+            <p class="mb-4 fs-5">আপনি কি একজন কৃষক? অথবা আমাদের সেবা নিতে আগ্রহী? আজই যোগাযোগ করুন।</p>
+            <a href="./contuct.html" class="btn btn-light btn-lg text-success fw-bold px-5">যোগাযোগ করুন</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>AgriHub</h5>
+                    <p>কৃষকের বন্ধু, আধুনিক কৃষির পথপ্রদর্শক।</p>
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="./index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="./about.html" class="text-white text-decoration-none ">About</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                        <li><a href="./products.html" class="text-white text-decoration-none">Products</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4 text-md-end">
+                    <h5>Follow Us</h5>
+                    <p>Facebook | Instagram | Twitter</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">&copy; 2026 AgriHub | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
